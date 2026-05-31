@@ -43,7 +43,7 @@
 | ROC-AUC | 0.6471 |
 | Gini Coefficient | 0.2942 |
 | KS Statistic | 0.2124 |
-| Average Precision | 0.1475 |
+
 
 ### Business Insights
 
